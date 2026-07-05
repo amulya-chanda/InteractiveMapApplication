@@ -1,1 +1,3 @@
 # InteractiveMapApplication
+
+Initial changes
